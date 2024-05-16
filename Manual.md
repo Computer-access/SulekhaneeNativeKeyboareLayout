@@ -67,6 +67,6 @@ Keyboard Combination Table:
 | ' | ಉ | ಊ |
 | \` | ‍್ \ ್‌ |
 
-##capslog layout
+## capslog layout
 
 [go to home page](<README.md>)
