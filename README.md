@@ -1,5 +1,27 @@
 # Kannada Phonetic Keyboard Sulekhanee
 The phonetic keyboard to typing Kannada in any application.
+
+## A newer Sulekhanee is available
+
+This is the earlier Sulekhanee keyboard, made for Kannada in 2024 with Microsoft Keyboard Layout Creator (MSKLC). Its successor is [Sulekhanee Native Keyboard](https://github.com/Computer-access/Sulekhanee-Native-Keyboard), a new program for Windows 10 and 11. If you are starting now, we suggest the new one. You can [download it from its latest release](https://github.com/Computer-access/Sulekhanee-Native-Keyboard/releases/latest).
+
+What the new keyboard adds:
+
+* One key for both forms of a vowel. It types the vowel sign after a consonant and the standalone vowel anywhere else: `k` `e` types ಕೆ, and `e` alone types ಎ. The keyboard on this page needs a separate key for each form.
+* Thirteen languages instead of one: Sanskrit, Kannada, Hindi, Marathi, Konkani, Telugu, Tamil, Malayalam, Punjabi, Gujarati, Bengali, Assamese and Odia.
+* A settings program, where you can change any key without MSKLC.
+* Sulekhanee Editor, a text editor that converts old Nudi and Baraha text to Unicode and exports to Word.
+
+If you already type with this keyboard, most of the new Kannada layout will be familiar. These are the main changes:
+
+* The consonants stay on the same keys, except two: ಞ moves from `Shift+Z` to `Z`, and ಙ moves from `Shift+X` to `Shift+Z`.
+* The standalone vowels no longer have keys of their own. ಆ is now `Shift+A`, ಇ is `I`, ಈ is `Shift+I`, ಉ is `U`, ಊ is `Shift+U`, ಎ is `E`, ಏ is `Shift+E`, ಐ is `Shift+Y`, ಒ is `O`, ಓ is `Shift+O` and ಔ is `Shift+V`.
+* The keys that typed those vowels here, such as the semicolon, the apostrophe and the square brackets, now type punctuation.
+* ಋ moves from `Shift+F` to `Shift+R`, and the nukta moves to `Shift+X`.
+* The avagraha (ಽ) comes by itself when you press `A` after ಎ, ಏ, ಒ or ಓ, or after their vowel signs. Here it is `Shift+7`.
+
+This earlier keyboard, its manual and its source file remain available here, and the rest of this page describes it.
+
 ## Introduction
 
 The Kannada Phonetic Keyboard Sulekhanee, developed by visually impaired individuals, is a keyboard layout designed to enhance Kannada typing speed and ease of use across various applications. This innovative design makes Kannada computing more accessible for everyone, especially those with visual impairments.
